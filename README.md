@@ -49,6 +49,7 @@ Want to add a tool? See [CONTRIBUTING.md](CONTRIBUTING.md), or use the [submissi
   * [Get Yourself A Citable Code for Anything](#get-yourself-a-citable-code-for-anything)
   * [Open Science](#open-science)
   * [Tips for Researchers](#tips-for-researchers)
+  * [ScholarFellow](https://jobs.scholarfellow.com/): Free search of open PhD, postdoc and faculty positions at universities and research institutes worldwide, linking each to the official advertisement.
 * [Pacifier](#pacifier)
 * [Online Discussions](#online-discussions)
 * [Open Source](#open-source)
